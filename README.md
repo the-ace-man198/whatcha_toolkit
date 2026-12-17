@@ -1,5 +1,5 @@
 # whatcha_toolkit
-A Python-script based toolkit meant for nosy cybersecurity students who want to know more about what's going on around them.
+Welcome to the Whatcha Testing? toolkit! A Python-script based repository meant for nosy cybersecurity students who want to know more about what's going on around them in the system, network, and more.
 
 ## Tools
 
@@ -38,7 +38,7 @@ If you encounter a Permission denied error while running a network scan, launch 
 `sudo python3 main_toolkit_whatcha.py`
 
 
-### Base64 Encoder/Decoder
+### Whatcha Look Like? - Base64 Encoder/Decoder
 A simple Base64 encoding and decoding tool.
 
 **Requirements:**
