@@ -49,7 +49,7 @@ This script only relies on Python's built-in library's. No additional module ins
 
 ## Installation
 1. Clone the Repository
-`git clone 'https://github.com/the-ace-man198/whatcha_toolkit'`
+`git clone 'https://github.com/the-ace-man198/whatcha_toolkit.git'`
 . Navigate into the project directory:
 `cd /path/whatcha_toolkit`
 
