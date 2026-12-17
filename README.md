@@ -64,7 +64,7 @@ Or, on Debian/Kali/Ubuntu systems, install the required packages using apt:
 The toolkit must be launched through the main menu script. Individual tools are accessed through the menu and cannot be run individually unless the script is modified.
 
 **Running the Main Menu:**
-`python3 main.py`
+`python3 main_toolkit_whatcha.py`
 
 To exit the toolkit and return to the terminal, select the Exit option from the main menu.
 
