@@ -49,8 +49,8 @@ This script only relies on Python's built-in library's. No additional module ins
 
 ## Installation
 1. Clone the Repository
-`git clone <repository-url>`
-Navigate into the project directory:
+`git clone 'https://github.com/the-ace-man198/whatcha_toolkit'`
+. Navigate into the project directory:
 `cd /path/whatcha_toolkit`
 
 2. Install Dependencies
@@ -67,24 +67,6 @@ The toolkit must be launched through the main menu script. Individual tools are 
 `python3 main.py`
 
 To exit the toolkit and return to the terminal, select the Exit option from the main menu.
-
-## Project Structure
-
-whatcha_toolkit
-│
-|-- main_toolkit_whatcha.py
-├-- requirements.txt
-│-- README.md
-|-- .gitignore
-|
-└── Tools/
-    ├-- network_whatcha.py
-    ├-- whois_whatcha.py
-    ├-- base64_whatcha.py
-    |-- __init__.py
-    │
-    └── whatcha_scan_files/
-        └── (Saved .pcap files from network_whatcha.py)
 
 
 ## Disclaimer
